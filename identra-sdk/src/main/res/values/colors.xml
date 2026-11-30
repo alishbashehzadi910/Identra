@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#111111</color>
+    <color name="identra_dark_blue">#0A2F6B</color>
+    <color name="identra_royal_blue">#144EAD</color>
+    <color name="identra_wave_top">#0B3D91</color>
+    <color name="identra_light_blue">#DCE9FF</color>
+    <color name="identra_light_bg">#EAF2FF</color>
+    <color name="identra_text_dark">#3A3A3A</color>
+    <color name="identra_grey">#8A8A8A</color>
+    <color name="identra_divider">#CBD5E1</color>
+</resources>

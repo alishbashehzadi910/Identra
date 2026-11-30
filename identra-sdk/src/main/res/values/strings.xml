@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">identra-sdk</string>
+    <string name="identra_title">Identra</string>
+    <string name="identra_tagline">Verify Identity. Build Trust.</string>
+    <string name="identra_description">Securely verify your identity\nin just a few simple steps.</string>
+    <string name="identra_start_verification">Start Verification  →</string>
+    <string name="identra_powered_by">Powered by Identra</string>
+</resources>

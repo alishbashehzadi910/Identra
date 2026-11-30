@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_welcome_waves"
+    android:fillViewport="true"
+    android:scrollbars="none"
+    tools:context=".IdentraWelcomeActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:paddingStart="24dp"
+        android:paddingTop="72dp"
+        android:paddingEnd="24dp"
+        android:paddingBottom="24dp">
+
+        <!-- 1. Centered Shield Logo on White Background (145dp x 155dp) -->
+        <ImageView
+            android:id="@+id/ivShieldLogo"
+            android:layout_width="155dp"
+            android:layout_height="165dp"
+            android:contentDescription="@string/identra_title"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_identra_shield_logo" />
+
+        <!-- 2. Title: Identra -->
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:letterSpacing="-0.02"
+            android:text="@string/identra_title"
+            android:textColor="#0A2F6B"
+            android:textSize="44sp"
+            android:textStyle="bold" />
+
+        <!-- 3. Subtitle 1: Verify Identity. Build Trust. -->
+        <TextView
+            android:id="@+id/tvTagline"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:gravity="center"
+            android:text="@string/identra_tagline"
+            android:textColor="#1E293B"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <!-- 4. Subtitle 2: Securely verify your identity in just a few simple steps. -->
+        <TextView
+            android:id="@+id/tvDescription"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:gravity="center"
+            android:lineSpacingExtra="4dp"
+            android:text="@string/identra_description"
+            android:textColor="#475569"
+            android:textSize="18sp" />
+
+        <!-- 5. Hero ID Card Illustration -->
+        <ImageView
+            android:id="@+id/ivIdCardHero"
+            android:layout_width="280dp"
+            android:layout_height="184dp"
+            android:layout_marginTop="24dp"
+            android:contentDescription="ID Card Illustration"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_id_card_hero" />
+
+        <!-- Flexible Spacer -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:minHeight="24dp" />
+
+        <!-- 6. Bottom Dark Navy Pill Button -->
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnStartVerification"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginStart="24dp"
+            android:layout_marginEnd="24dp"
+            android:layout_marginBottom="24dp"
+            android:background="@drawable/bg_navy_pill_btn"
+            android:elevation="6dp"
+            android:text="@string/identra_start_verification"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <!-- 7. Footer: — Powered by Identra — -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:layout_marginBottom="8dp">
+
+            <View
+                android:layout_width="24dp"
+                android:layout_height="2dp"
+                android:layout_marginEnd="10dp"
+                android:background="#94A3B8" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/identra_powered_by"
+                android:textColor="#334155"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <View
+                android:layout_width="24dp"
+                android:layout_height="2dp"
+                android:layout_marginStart="10dp"
+                android:background="#94A3B8" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

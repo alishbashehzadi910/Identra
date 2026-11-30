@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="390dp"
+    android:height="844dp"
+    android:viewportWidth="390"
+    android:viewportHeight="844">
+
+    <!-- White Base Background -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M0,0 L390,0 L390,844 L0,844 Z" />
+
+    <!-- Top Light Blue Accent Wave (#DCE9FF) - stays above logo -->
+    <path
+        android:fillColor="#DCE9FF"
+        android:pathData="M0,0 L390,0 L390,130 C300,95 200,80 0,105 Z" />
+
+    <!-- Top Dark Royal Blue Wave (#0B3D91) sweeping top right - stays completely above logo -->
+    <path
+        android:fillColor="#0B3D91"
+        android:pathData="M0,0 L390,0 L390,95 C290,70 180,50 0,65 Z" />
+
+    <!-- Soft Bottom Light Blue Wave (#DCE9FF) -->
+    <path
+        android:fillColor="#DCE9FF"
+        android:pathData="M0,770 C120,740 260,680 390,620 L390,844 L0,844 Z" />
+
+    <!-- Bottom Soft Wave Overlay (#99EAF2FF) -->
+    <path
+        android:fillColor="#99EAF2FF"
+        android:pathData="M0,730 C140,715 265,745 390,780 L390,844 L0,844 Z" />
+
+</vector>
